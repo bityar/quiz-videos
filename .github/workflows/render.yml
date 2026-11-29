@@ -44,6 +44,7 @@ jobs:
       BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
       BUFFER_API_KEY_2: ${{ secrets.BUFFER_API_KEY_2 }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_FREE_API_KEY: ${{ secrets.GEMINI_FREE_API_KEY }}  # бесплатный ключ — подбор картинок
       GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
       GOOGLE_SA_JSON: ${{ secrets.GOOGLE_SA_JSON }}
       PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
