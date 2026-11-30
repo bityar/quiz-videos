@@ -78,6 +78,11 @@ jobs:
           elif echo '${{ inputs.args }}' | grep -q '"words"'; then
             echo "words=true" >> $GITHUB_OUTPUT
           fi
+      - name: Cache alignment model (MMS)
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/torch
+          key: mms-fa-v1
       - name: Cache voices and models
         uses: actions/cache@v4
         with:
@@ -90,6 +95,7 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
           pip install numpy scipy pillow piper-tts faster-whisper google-auth requests
+          pip install torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu && pip install pypinyin || echo "[выравнивание] не установилось — проверка концов слов будет Whisper'ом"
           if [ "${{ steps.plan.outputs.words }}" = "true" ]; then
             pip install torch --index-url https://download.pytorch.org/whl/cpu
             pip install "kokoro>=0.9.4" soundfile "misaki[zh]"
