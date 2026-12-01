@@ -42,7 +42,9 @@ jobs:
       TELEGRAM_CHANNEL_ES: ${{ secrets.TELEGRAM_CHANNEL_ES }}
       TELEGRAM_CHANNEL_ZH: ${{ secrets.TELEGRAM_CHANNEL_ZH }}
       BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      IG_GRAPH_TOKEN: ${{ secrets.IG_GRAPH_TOKEN }}  # истории Instagram напрямую, с отметкой канала
       BUFFER_API_KEY_2: ${{ secrets.BUFFER_API_KEY_2 }}
+      BUFFER_API_KEY_3: ${{ secrets.BUFFER_API_KEY_3 }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_FREE_API_KEY: ${{ secrets.GEMINI_FREE_API_KEY }}  # бесплатный ключ — подбор картинок
       GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
